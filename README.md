@@ -4,7 +4,7 @@ This project investigates the sentiments of people about the existential threat 
 1. **Getting tweets about climate change**
 2. **Analyzing the sentiments of the tweets**
 
-The former problem is solved using **Twitter Scrapping**. While the latter is dealt with using **Machine Learning**. Let's dig deeper.
+The former problem is solved using **Twitter Scrapping**. While the latter is dealt with using **VADER**, a rule-based sentiment analysis tool. Let's dig deeper.
 
 |        Task      |            Description              |         Tools/Packages Used               |
 | :---             |                :----:                   |          :---                             |
@@ -17,7 +17,9 @@ The former problem is solved using **Twitter Scrapping**. While the latter is de
 # Getting tweets about climate change
 The tweets were obtained through Twitter scrapping. For that, [Snscrape](https://pypi.org/project/snscrape/)'s **TwitterSearchScraper** function was used. The detailed code is available in the **Twitter_scrapping** notebook.
 
-Totally, 3000 tweets per day were extracy=ted for the 370 days. This amounts to 1,110,000 or **1.1 Million** tweets. The tweets data is present in the **Dataset** directory.
+The target was 3000 tweets per day for 370 days. The final dataset has **1,020,515** tweets. After removing the NULL values, the non-English tweets, and the duplicates, **968,090** tweets were analyzed.
+
+**The dataset is currently not available for download.** The CSV file in the **Dataset** directory is only a Git LFS pointer, and Git LFS is disabled for this repository.
 
 # Analyzing the sentiments of the tweets
 This part consisted of a couple of steps.
@@ -81,5 +83,7 @@ The analysis can be summed up using the following graph:
 
 <img src="https://github.com/MUmairAB/Twitter-Climate-Change-Sentiment-Analysis/blob/main/Visualizations/sentiment3%20pie%20chart.png" style="height: 284px; width: 430px;"/>
 
-This graph shows that **pro-climate tweets and anti-climate tweets are equal in numbers**. This means that we need to have an aggressive climate awareness campaign and let people know that **Climate Change is Real and is an Existential Threat**.
+This graph shows that **positive and negative tweets are almost equal in numbers**: 385,161 tweets (39.8%) are positive, 394,013 (40.7%) are negative, and 188,916 (19.5%) are neutral.
+
+VADER measures the tone of a tweet, not the opinion of its author about climate change. For example, a tweet that warns about climate change can have a negative tone. So, these results do not show how many people support or oppose climate action.
 
