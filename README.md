@@ -19,7 +19,7 @@ The tweets were obtained through Twitter scrapping. For that, [Snscrape](https:/
 
 The target was 3000 tweets per day for 370 days. The final dataset has **1,020,515** tweets. After removing the NULL values, the non-English tweets, and the duplicates, **968,090** tweets were analyzed.
 
-**The dataset is currently not available for download.** The CSV file in the **Dataset** directory is only a Git LFS pointer, and Git LFS is disabled for this repository.
+**The dataset is no longer available.** The CSV file in the **Dataset** directory is only a Git LFS pointer. The notebooks still show the outputs of the original run.
 
 # Analyzing the sentiments of the tweets
 This part consisted of a couple of steps.
